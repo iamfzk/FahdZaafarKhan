@@ -15,7 +15,7 @@ public class Hello {
             }
             int topScore = 100;
             if (topScore <= 100) {
-                System.out.println("You got the high school");
+                System.out.println("You got the high score");
             }
             int secondTopScore = 60;
             if (topScore > secondTopScore && topScore < 100) {
@@ -31,7 +31,7 @@ public class Hello {
 
             }
             boolean isCar = false;
-            if (isCar = true) {
+            if (isCar == true) {
                 System.out.println("This is not supposed to happen");
             }
             String makeOfCar = "Volkswagen";
@@ -43,10 +43,10 @@ public class Hello {
             System.out.println(s);
             double  myFirstValue = 20.00d;
             double mySecondValue = 80.00d;
-            double myValueTotal =myFirstValue + secondTopScore *100.00d;
+            double myValueTotal = (myFirstValue + mySecondValue) * 100.00d;
             System.out.println("MyValuesTotal = " + myValueTotal);
             double theRemainder = myValueTotal % 40.00d;
-            System.out.println("theReemainder = + theRemainder");
+            System.out.println("theRemainder = " + theRemainder);
             boolean isNoRemainder = (theRemainder==0) ? true : false;
             System.out.println("isNoRemainder = " + isNoRemainder);
             if (!isNoRemainder) {
